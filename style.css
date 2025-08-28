@@ -1,0 +1,29 @@
+*{
+	margin: 0;
+	padding: 0%;
+	box-sizing: border-box;
+	font-family: monospace;
+}
+html,body{
+	height: 100%;
+	width: 100%;
+	background-color: rgb(240, 241, 219);
+	display: flex;
+	align-items: center;
+	gap: 30px;
+	justify-content: center;
+}
+img{
+	height: 250px;
+	border-radius: 10px;
+	width: 170px;
+}
+button{
+	padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	background-color: #06bd86;
+	color: #fff;
+	font-size: 20px;
+	font-weight: 600;
+}
